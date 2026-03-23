@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>skillissue.md</title>
+    <meta
+      name="description"
+      content="The personal file that tells models when to loop you in and when to just handle it."
+    />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23ff6f3c'/%3E%3Cpath d='M18 20h28v6H18zm0 10h20v6H18zm0 10h28v6H18z' fill='%23fff7f2'/%3E%3C/svg%3E"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=IBM+Plex+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="site-header">
+        <a class="brand" href="#top">skillissue.md</a>
+        <nav class="site-nav" aria-label="Primary">
+          <a href="#generator">Generator</a>
+          <a href="#spec">Spec</a>
+          <a href="#examples">Examples</a>
+        </nav>
+      </header>
+
+      <main id="top">
+        <section class="hero section reveal">
+          <div class="hero-copy">
+            <p class="eyebrow">The personal file for working with models</p>
+            <h1>No more making experts babysit their strengths.</h1>
+            <p class="lede">
+              <strong>skillissue.md</strong> is a tiny Markdown file that tells
+              a model two things before work starts:
+              <span>what you want to stay involved in</span> and
+              <span>what you want it to own without bothering you.</span>
+            </p>
+            <div class="hero-points">
+              <div class="hero-card">
+                <p class="card-kicker">Real Skills</p>
+                <p>Loop me in. Ask for confirmation. Show me the work.</p>
+              </div>
+              <div class="hero-card accent">
+                <p class="card-kicker">Skill Issues</p>
+                <p>Handle it autonomously. Do not ping me unless blocked.</p>
+              </div>
+            </div>
+            <div class="hero-actions">
+              <a class="button primary" href="#generator">Generate my file</a>
+              <a class="button secondary" href="#spec">Read the spec</a>
+            </div>
+          </div>
+          <div class="hero-preview">
+            <div class="code-window">
+              <div class="code-window__bar">
+                <span></span>
+                <span></span>
+                <span></span>
+              </div>
+              <pre><code>---
+name: "Andre"
+version: "1.0"
+updated: "2026-03-23"
+---
+
+# Real Skills
+- Product strategy -> loop me in early, I want to steer direction
+- Writing voice -> show me final wording before it goes out
+
+# Skill Issues
+- CSS edge cases -> just fix them
+- Calendar wrangling -> handle scheduling without involving me
+
+# Preferences
+- Tone: sharp, clear, a little too online
+- Escalate only when: money, brand, or blockers are involved</code></pre>
+            </div>
+          </div>
+        </section>
+
+        <section class="how-it-works section reveal">
+          <div class="section-heading">
+            <p class="eyebrow">How it works</p>
+            <h2>One file. Three sections. Much less nonsense.</h2>
+          </div>
+          <div class="steps">
+            <article class="step-card">
+              <span class="step-number">01</span>
+              <h3>Write your Real Skills</h3>
+              <p>
+                These are the areas where you want a model to slow down, show
+                work, and keep you in the loop.
+              </p>
+            </article>
+            <article class="step-card">
+              <span class="step-number">02</span>
+              <h3>Confess your Skill Issues</h3>
+              <p>
+                These are the things you want handled autonomously because you
+                would genuinely rather not deal with them.
+              </p>
+            </article>
+            <article class="step-card">
+              <span class="step-number">03</span>
+              <h3>Hand the file to the model</h3>
+              <p>
+                Put it in your home folder, repo, docs, or paste it into custom
+                instructions so the model reads your rules first.
+              </p>
+            </article>
+          </div>
+          <div class="agent-handoff">
+            <div>
+              <p class="eyebrow">Project Handoff</p>
+              <h3>Tell your project instructions where to find the user map.</h3>
+              <p>
+                If a project already uses <code>AGENTS.md</code>, add a short note telling the
+                agent to read <code>skillissue.md</code> to understand the user's competence zones:
+                where to loop them in and where to just handle it.
+              </p>
+            </div>
+            <pre><code>Read `skillissue.md` before starting work to understand the user's competence zones:
+- Real Skills: loop the user in, ask for confirmation, and show work
+- Skill Issues: handle autonomously unless blocked</code></pre>
+          </div>
+        </section>
+
+        <section id="generator" class="generator section reveal">
+          <div class="section-heading">
+            <p class="eyebrow">Generator</p>
+            <h2>Build your `skillissue.md` in the browser.</h2>
+            <p>
+              Fill the form, steal a preset, tweak the details, and copy the
+              Markdown when it looks right.
+            </p>
+          </div>
+
+          <div class="generator-toolbar">
+            <div class="preset-group" role="group" aria-label="Example presets">
+              <button class="chip preset-button" type="button" data-preset="developer">
+                Developer
+              </button>
+              <button class="chip preset-button" type="button" data-preset="founder">
+                Founder
+              </button>
+              <button class="chip preset-button" type="button" data-preset="creator">
+                Creator
+              </button>
+            </div>
+            <p class="toolbar-note">Need a starting point? Load an example and edit from there.</p>
+          </div>
+
+          <div class="generator-grid">
+            <form id="generator-form" class="generator-form">
+              <div class="input-grid">
+                <label>
+                  <span>Name</span>
+                  <input id="name" name="name" type="text" placeholder="0x Plato" />
+                </label>
+                <label>
+                  <span>Version</span>
+                  <input id="version" name="version" type="text" value="1.0" />
+                </label>
+                <label>
+                  <span>Updated</span>
+                  <input id="updated" name="updated" type="date" />
+                </label>
+              </div>
+
+              <section class="builder-section">
+                <div class="builder-header">
+                  <div>
+                    <h3>Real Skills</h3>
+                    <p>Loop you in, ask questions, show changes.</p>
+                  </div>
+                  <button
+                    class="button small secondary"
+                    type="button"
+                    data-add-section="real-skills"
+                  >
+                    Add skill
+                  </button>
+                </div>
+                <div id="real-skills" class="entry-list"></div>
+              </section>
+
+              <section class="builder-section">
+                <div class="builder-header">
+                  <div>
+                    <h3>Skill Issues</h3>
+                    <p>Handle autonomously, escalate only when blocked.</p>
+                  </div>
+                  <button
+                    class="button small secondary"
+                    type="button"
+                    data-add-section="skill-issues"
+                  >
+                    Add issue
+                  </button>
+                </div>
+                <div id="skill-issues" class="entry-list"></div>
+              </section>
+
+              <section class="builder-section">
+                <div class="builder-header">
+                  <div>
+                    <h3>Preferences</h3>
+                    <p>Add tone, escalation rules, output preferences, and hard no's.</p>
+                  </div>
+                  <button
+                    class="button small secondary"
+                    type="button"
+                    data-add-section="preferences"
+                  >
+                    Add preference
+                  </button>
+                </div>
+                <div id="preferences" class="entry-list preferences"></div>
+              </section>
+            </form>
+
+            <aside class="preview-panel">
+              <div class="preview-header">
+                <div>
+                  <p class="eyebrow">Live preview</p>
+                  <h3>Your generated file</h3>
+                </div>
+                <div class="preview-actions">
+                  <button id="copy-button" class="button small primary" type="button">
+                    Copy Markdown
+                  </button>
+                  <button id="download-button" class="button small secondary" type="button">
+                    Download
+                  </button>
+                </div>
+              </div>
+              <pre class="preview-code"><code id="preview-output"></code></pre>
+              <p id="status-message" class="status-message" aria-live="polite"></p>
+            </aside>
+          </div>
+        </section>
+
+        <section id="spec" class="spec section reveal">
+          <div class="section-heading">
+            <p class="eyebrow">Spec</p>
+            <h2>A lightweight format with just enough structure.</h2>
+          </div>
+          <div class="spec-grid">
+            <article class="spec-card">
+              <h3>File name</h3>
+              <p>Use <code>skillissue.md</code>.</p>
+            </article>
+            <article class="spec-card">
+              <h3>Frontmatter</h3>
+              <p>
+                Optional YAML frontmatter with
+                <code>name</code>, <code>version</code>, and <code>updated</code>.
+              </p>
+            </article>
+            <article class="spec-card">
+              <h3>Canonical sections</h3>
+              <p>
+                Use <code># Real Skills</code>, <code># Skill Issues</code>, and
+                <code># Preferences</code>.
+              </p>
+            </article>
+          </div>
+          <div class="spec-rules">
+            <div class="rule">
+              <h3>Real Skills</h3>
+              <p>
+                The model should loop you in, ask for confirmation, and keep you
+                involved in these areas.
+              </p>
+            </div>
+            <div class="rule">
+              <h3>Skill Issues</h3>
+              <p>
+                The model should take over and handle these areas without
+                bothering you unless it is blocked.
+              </p>
+            </div>
+            <div class="rule">
+              <h3>Preferences</h3>
+              <p>
+                Use this section for tone, escalation rules, review thresholds,
+                and output formatting.
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <section id="examples" class="examples section reveal">
+          <div class="section-heading">
+            <p class="eyebrow">Examples</p>
+            <h2>Steal a format. Tell the truth. Ship a better workflow.</h2>
+          </div>
+          <div class="examples-grid">
+            <article class="example-card">
+              <h3>Developer</h3>
+              <p>
+                Keeps control over architecture and code review taste. Delegates
+                CSS, release notes, and dependency cleanup.
+              </p>
+            </article>
+            <article class="example-card">
+              <h3>Founder</h3>
+              <p>
+                Stays involved in messaging and big bets. Hands off spreadsheet
+                cleanup, vendor compare tables, and scheduling chaos.
+              </p>
+            </article>
+            <article class="example-card">
+              <h3>Creator</h3>
+              <p>
+                Owns voice, taste, and final cuts. Delegates captions, metadata,
+                repetitive outreach, and admin sludge.
+              </p>
+            </article>
+          </div>
+        </section>
+
+        <section class="faq section reveal">
+          <div class="section-heading">
+            <p class="eyebrow">FAQ</p>
+            <h2>Short answers for the obvious questions.</h2>
+          </div>
+          <div class="faq-list">
+            <article class="faq-item">
+              <h3>Where should I put it?</h3>
+              <p>
+                Anywhere the model will see it before work starts: home folder,
+                repo root, docs folder, gist, or pasted directly into setup
+                instructions.
+              </p>
+            </article>
+            <article class="faq-item">
+              <h3>Is frontmatter required?</h3>
+              <p>
+                No. It is useful metadata, not the soul of the format. The
+                section headings matter more than the extra keys.
+              </p>
+            </article>
+            <article class="faq-item">
+              <h3>Will every model support it?</h3>
+              <p>
+                Not automatically. This is a portable convention. You still need
+                to point the model at the file or paste it into the context.
+              </p>
+            </article>
+            <article class="faq-item">
+              <h3>How detailed should entries be?</h3>
+              <p>
+                Enough to change behavior. Short topic plus a clear instruction
+                is usually perfect.
+              </p>
+            </article>
+          </div>
+        </section>
+      </main>
+
+      <footer class="site-footer reveal">
+        <div>
+          <p class="eyebrow">Make it painfully clear</p>
+          <h2>Tell models when to involve you and when to just get it done.</h2>
+        </div>
+        <a class="button primary" href="#generator">Generate my file</a>
+      </footer>
+    </div>
+
+    <template id="skill-entry-template">
+      <article class="entry-card">
+        <div class="entry-fields">
+          <label>
+            <span>Topic</span>
+            <input class="entry-topic" type="text" placeholder="CSS edge cases" />
+          </label>
+          <label>
+            <span>Instruction</span>
+            <textarea
+              class="entry-instruction"
+              rows="2"
+              placeholder="Just handle this without involving me."
+            ></textarea>
+          </label>
+        </div>
+        <button class="remove-entry" type="button" aria-label="Remove entry">Remove</button>
+      </article>
+    </template>
+
+    <template id="preference-entry-template">
+      <article class="entry-card preference-card">
+        <div class="entry-fields">
+          <label>
+            <span>Preference</span>
+            <input class="entry-topic" type="text" placeholder="Tone" />
+          </label>
+          <label>
+            <span>Value</span>
+            <textarea
+              class="entry-instruction"
+              rows="2"
+              placeholder="Sharp, clear, and very online."
+            ></textarea>
+          </label>
+        </div>
+        <button class="remove-entry" type="button" aria-label="Remove entry">Remove</button>
+      </article>
+    </template>
+
+    <script src="script.js"></script>
+  </body>
+</html>
